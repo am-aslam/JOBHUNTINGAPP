@@ -1,0 +1,38 @@
+name: job_hunting_app
+description: Job Hunting Automation App - Find, Apply, Track remote jobs
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State management
+  provider: ^6.1.2
+  
+  # HTTP client
+  http: ^1.2.1
+  
+  # UI components
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.2.1
+  
+  # File picking
+  file_picker: ^8.0.3
+  
+  # Local storage
+  shared_preferences: ^2.2.3
+  
+  # Icons
+  flutter_svg: ^2.0.10+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

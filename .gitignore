@@ -1,0 +1,44 @@
+# ── Python / Backend ──────────────────────────────────────────────────────────
+backend/.env
+backend/__pycache__/
+backend/*.pyc
+backend/*.pyo
+backend/*.db
+backend/venv/
+backend/.venv/
+backend/*.egg-info/
+backend/dist/
+backend/build/
+*.log
+
+# ── Flutter ───────────────────────────────────────────────────────────────────
+flutter_app/.dart_tool/
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+flutter_app/.packages
+flutter_app/.pub-cache/
+flutter_app/.pub/
+flutter_app/build/
+flutter_app/android/.gradle/
+flutter_app/android/local.properties
+# key.properties contains passwords - keep locally, never commit
+flutter_app/android/key.properties
+# Keystore - keep locally for signing, never commit to public repos
+flutter_app/android/app/*.jks
+flutter_app/ios/Pods/
+flutter_app/ios/.symlinks/
+flutter_app/ios/Flutter/Flutter.framework
+flutter_app/ios/Flutter/Flutter.podspec
+flutter_app/ios/Runner/GeneratedPluginRegistrant.*
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ── Secrets ───────────────────────────────────────────────────────────────────
+*.env
+*.pem
+*.key
+secrets/
